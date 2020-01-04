@@ -2,10 +2,10 @@
 
 This tutorial accompanies the chapter on Toplogical Data Analysis in the book _Data Science for Mathematicians_.
 
-The tutorial uses code from Ripser (https://github.com/Ripser/ripser) by Ulrich Bauer (Bauer, 2015), scikit-learn (http://scikit-learn.org/stable/), and a variety of other places, referenced throughout the text.
+The tutorial uses code from Ripser (https://github.com/Ripser/ripser) by Ulrich Bauer (Bauer, 2015) and a variety of other places, referenced throughout the text.
 
 The first section of this tutorial (Persistent homology) requires no software download.
-However, you do need to download some datasets, which you can do by going to the webpage https://github.com/henryadams/Leiden-PersistentHomology and clicking on the "Clone or download" button.
+However, you do need to download some datasets, which you can do by going to the webpage https://github.com/ds4m/topological-data-analysis and clicking on the "Clone or download" button.
 
 
 # Persistent homology
