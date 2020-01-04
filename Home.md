@@ -132,7 +132,7 @@ _Exercise_:
 Write a script (say in Python, or some other language) that selects 400 points uniformly at random (or approximately uniformly at random) from the "coconut shell" _{(x,y,z)|0.95<sup>2</sup>&le;x<sup>2</sup>+y<sup>2</sup>+z<sup>2</sup>&le;1.05<sup>2</sup>}_ in _R<sup>3</sup>_. Compute its persistent homology barcodes using Ripser.
 
 _Exercise_:
-Write a Python script (or code in some other language) that will select _n_ even-spaced points from the unit circle in the plane. Compute the persistent homology of the Vietoris-Rips complex of 4 points, 6, 9, 12, 15 points, and 20 equally spaced points.
+Write a Python script (or code in some other language) that will select _n_ even-spaced points from the unit circle in the plane. Compute the persistent homology of the Vietoris-Rips complex of 4, 6, 9, 12, 15, and 20 equally spaced points on the circle.
 
 Do you get ever homology above dimension 1?
 
