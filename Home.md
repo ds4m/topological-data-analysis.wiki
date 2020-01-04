@@ -21,7 +21,7 @@ The easiest way to run Ripser is in a live demo in your browser, for which no in
 ### House example - distance matrix
 
 For example, we can use Ripser to compute the persistent homology of the Vietoris-Rips complex of the following 5 points in the plane.
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/houseCoord.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/houseCoord.png)
 
 The file house_distances.txt is in the folder ``Leiden-PersistentHomology/persistent-homology/distance_matrices`. It is the 5x5 distance matrix corresponding to the following collection of 5 points in the plane; the entries of this file are
 ```
@@ -33,23 +33,23 @@ The file house_distances.txt is in the folder ``Leiden-PersistentHomology/persis
 ```
 
 At the Ripser live webpage, enter the following input
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_distances_input.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/house_distances_input.png)
 
 Ripser should give the following output in your browser
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_example_output.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/house_example_output.png)
 Note that the 5 connected components merge into one, with merging events happening at scales (the square root of 2) and 2. There is a single 1-dimensional feature, beginning at scale parameter 2 and ending at scale parameter (the square root of 8).
 
 ### House example - point cloud
 
 Instead of loading a distance matrix, it is also possible to to load in a set of points in Euclidean space, listed by their Euclidean coordinates. See for example the file `house_points.txt` in the folder `Leiden-PersistentHomology/persistent-homology/point_clouds`. It is the 5x2 matrix corresponding to the same collection of 5 points in the plane. To input a point cloud in Ripser live, simply select the option `point cloud` instead of `distance matrix`. You will get the same output as above!
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/house_points_input.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/house_points_input.png)
 
 ### Torus example
 
 The following example computes the persistent homology barcodes of a _20 x 20_ grid of 400 points on the unit torus _S<sup>1</sup> x S<sup>1</sup>_ in _R<sup>4</sup>_, where a small amount of noise has been added to each point. Only a subset of the intervals are shown below.
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output0.png)
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output1.png)
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/torus_points_output2.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/torus_points_output0.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/torus_points_output1.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/torus_points_output2.png)
 Note that the long barcodes (roughly between scale parameter 0.7 and 1.5) recover the homology of the torus, with a single connected component, with two 1-dimensional holes, and with a single 2-dimensional hole.
 
 ### Sphere example, with a python script to create the points
@@ -63,16 +63,16 @@ This is a Python script that samples 500 points from the unit sphere _S<sup>2</s
 (If you don't have Python running yet, the file `sphere_points.txt` should already be present in your folder `point_clouds`, and so you can just start from this step and feed those points into Ripser.)
 
 We can compute the persistent homology barcodes in Ripser. So that the computation finishes, we have asked Ripser to compute only up to scale parameter 1.2 (one can compute larger examples after downloading Ripser to one's machine, as in a later section). Only a subset of the intervals are shown below.
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output0.png)
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output1.png)
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/sphere_points_output2.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/sphere_points_output0.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/sphere_points_output1.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/sphere_points_output2.png)
 Note that the long barcodes (roughly between scale parameter 0.55 and 1.2) recover the homology of the 2-sphere, with a single connected component, with no 1-dimensional holes, and with a single 2-dimensional hole.
 
 ## Ripser in your browser - cyclooctane data
 
 This is an example with a real dataset of cyclooctane molecule conformations.
 
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/Cyclooctane-boat-chair-3D-balls.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/Cyclooctane-boat-chair-3D-balls.png)
 The  cyclooctane molecule consists of a ring of 8 carbon atoms (black), each bonded to a pair of hydrogen atoms (white).
 
 The  cyclooctane molecule C<sub>8</sub>H<sub>16</sub> consists of a ring of 8 carbons atoms, each bonded to a pair of hydrogen atoms. A conformation of this molecule is a chemically and physically possible realization in 3D space, modulo translations and rotations. The locations of the carbon atoms in a conformation determine the locations of the hydrogen atoms via energy minimization, and hence each molecule conformation can be mapped to a point in _R<sup>24</sup>=R<sup>8x3</sup>_, as there are eight carbon atoms in the molecule and each carbon location is represented by three coordinates _x,y,z_. This map realizes the conformation space of  cyclooctane as a subset of _R<sup>24</sup>_. It turns out that the conformation space is a two-dimensional stratefied space, i.e. a two-dimensional manifold with singularities. Furthermore, Brown et al. (2008), Martin et al. (2010), and Martin and Watson (2011) show that the conformation space of  cyclooctane is the union of a sphere with a Klein bottle, glued together along two circles of singularities (see Figures 7 and 8 in Martin and Watson (2011)). Indeed, the algorithm they develop allows them to triangulate this conformation space from a finite sample.
@@ -80,9 +80,9 @@ The  cyclooctane molecule C<sub>8</sub>H<sub>16</sub> consists of a ring of 8 ca
 Zomorodian (2012) uses the cyclooctane dataset as an example to show that we can efficiently recover the homology groups of the conformation space using persistent homology. In this section we essentially follow Zomorodian's example. We begin with a sample of 1,000 points on the conformation space (this data is publicly available at Shawn Martin's webpage http://www.sandia.gov/~smartin/software.html) and compute the resulting persistent homology. We obtain the Betti numbers _Betti<sub>0</sub> = Betti<sub>1</sub> = 1_ and _Betti<sub>2</sub> = 2_, which match the homology groups of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
 
 The following example computes the persistent homology barcodes of 1,000 points from the configuration space of cyclooctane molecules in _R<sup>24</sup>. This dataset is in the file `Leiden-PersistentHomology/persistent-homology/point_clouds/cyclooctane_points.txt`. So that the computation finishes, we have asked Ripser to compute only up to scale parameter 1.3 (one can compute larger examples after downloading Ripser to one's machine, as in a later section). Only a subset of the intervals are shown below.
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output0.png)
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output1.png)
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/cyclooctane_points_output2.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/cyclooctane_points_output0.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/cyclooctane_points_output1.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/cyclooctane_points_output2.png)
 The long barcodes (roughly between scale parameter 0.65 and 1.25), with one connected component, one 1-dimensional hole, and two 2-dimensional holes, match the homology of the union of a sphere with a Klein bottle, glued together along two circles of singularities.
 
 ## Ripser in your browser - optical image patch data
@@ -92,17 +92,17 @@ This is an example with a real dataset of optical image patch data.
 The optical image database collected by van Hateren and van der Schaaf (1998) contains black and white digital photographs from a variety of indoor and outdoor scenes. Lee et al. (2003) study _3 x 3_ patches from these images, and Carlsson et al. (2008) continue the analysis of image patches using persistent homology. Carlsson et al. (2008) begin with a large collection of high-contrast, normalized _3 x 3_ pixel patches, each thought of as a point in _R<sup>9</sup>_. They change to the Discrete Cosine Transform (DCT) basis, which maps the patches to the unit sphere _S<sup>7</sup>_ in _R<sup>8</sup>_. They select from this space the 30% densest vectors, where density is based on the distance from a point to its 300th nearest neighbor. In Carlsson et al. (2008), this dense core subset is denoted _X(300,30)_. In the next example we verify the result from Carlsson et al. (2008): _X(300,30)_ has the topology of a circle.
 
 The following example computes the persistent homology barcodes of 1,000 points from _X(300,30)_. This dataset is in the file `Leiden-PersistentHomology/persistent-homology/point_clouds/optical_k300_points.txt`. So that the computation finishes, we have asked Ripser to compute only up to scale parameter 1.3 (one can compute larger examples after downloading Ripser to one's machine, as in a later section). Only a subset of the intervals are shown below.
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/optical_k300_points_output0.png)
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/optical_k300_points_output1.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/optical_k300_points_output0.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/optical_k300_points_output1.png)
 The long barcodes (roughly between scale parameter 0.5 and 1.25), with one connected component and one 1-dimensional hole, have the homology of a circle. This is good evidence that the core subset _X(300,30)_ is well-approximated by a circle. 
 
 We plot the projection of these points onto the first two linear gradient Discrete Cosine Transform basis vectors.
 
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/optical_k300_projected.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/optical_k300_projected.png)
 
 Projection of _X(300,30)_
 
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/primaryCircle.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/primaryCircle.png)
 
 Primary circle model for optical images
 
@@ -267,7 +267,7 @@ This should open a window in an internet browser. In this browser window, change
 
 Change directory to the folder `Leiden-PersistentHomology/topological-feature-vectors/data-6-shape-classes`. This subfolder contains persistence diagram data for 6 shape classes: (1) A unit cube (2) A circle of diameter one (3) A sphere of diameter one (4) Three clusters with centers randomly chosen in the unit cube (5) Three clusters within three clusters (6) A torus with a major diameter of one and a minor diameter of one half. These shape classes are described in Section 6.1 of the paper "Persistence Images: A Stable Vector Representation of Persistent Homology"
 
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/6ShapeClasses.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/6ShapeClasses.png)
 
 We produced 25 point clouds of 500 randomly sampled points from each shape class. We then add a level of Gaussian noise to each point, at a noise level neta=0.1 or neta=0.05. We then have already computed the persistent homology intervals in homological dimension i=0 and i=1.
 
@@ -277,7 +277,7 @@ By contrast, the file ToyData_PD_n1_21_3_1.txt corresponds to noise level neta=1
 
 Your task is to use machine learning to distinguish these six classes from each other. In a K-medoids clustering test, some accuracies and computation times are displayed for bottleneck distances, Wasserstein distances, persistence landscapes, and persistence images in Table 1 of "Persistence Images: A Stable Vector Representation of Persistent Homology". Do you have ideas for beating these accuracies or computation times?
 
-![](https://github.com/ICERM-TRIPODS-Top-ML/Top-ML/wiki/table1.png)
+![](https://github.com/ds4m/topological-data-analysis/wiki/table1.png)
 
 In the above table, PD means the persistence diagram equipped with either the _L<sup>1</sup>_ (1-Wasserstein), _L<sup>2</sup>_ (2-Wasserstein), or sup (bottleneck) metrics. PL means the persistence landscape, equipped with either the _L<sup>1</sup>_, _L<sup>2</sup>_, or sup metric. PI means the persistence image, equipped with either the _L<sup>1</sup>_, _L<sup>2</sup>_, or sup metric. But you should develop your own techniques for turning barcodes into feature vectors, and see how they compare!
 
